@@ -1,6 +1,6 @@
 # Compiled class file
 *.class
-
+ 
 # Log file
 *.log
 
@@ -9,7 +9,6 @@
 
 #node modules
 node_modules/
-
 
 # BlueJ files
 *.ctxt
