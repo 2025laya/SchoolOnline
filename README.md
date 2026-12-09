@@ -72,7 +72,10 @@ src/
     └── java/com/bootcamp/onlineschool/
         └── OnlineSchoolApplicationTests.java
 ```
+<<<<<<< HEAD
 
+=======
+>>>>>>> a092c1f6fc8f1ee5937f82f01664029337699a88
 # Lecture Practice
 in this lecture we had learned about git & github :
 - how to create repo

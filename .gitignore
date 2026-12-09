@@ -1,13 +1,20 @@
 # Compiled class file
 *.class
-
+ 
 # Log file
 *.log
 
+<<<<<<< HEAD
 # env file
 .env
 
 # node_modules
+=======
+# env text
+.env
+
+#node modules
+>>>>>>> a092c1f6fc8f1ee5937f82f01664029337699a88
 node_modules/
 
 # BlueJ files
